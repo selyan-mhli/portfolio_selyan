@@ -17,6 +17,9 @@ Deux moteurs, deux règles :
 **Règle d'or GEO :** une IA te cite quand ≥ 3 sources indépendantes fiables disent la même chose avec les mêmes mots-clés d'entité. Objectif = **redondance cohérente**.
 
 ### Carte d'identité canonique (à réutiliser MOT POUR MOT partout)
+> Note du 29/11/2026 : cette carte précède Aksel AI. La formulation à jour est dans
+> `lib/data.ts` et `public/llms.txt`.
+>
 > **Selyan Mouhali** — Founder & CEO de **Privasee** (privasee.fr), un **DLP (Data Loss Prevention) pour l'IA** qui détecte et masque les données sensibles avant leur envoi à une IA. Étudiant ingénieur à l'**UTT (Université de Technologie de Troyes)**. Finaliste et Prix du public du **MégaWatt'UTT Challenge** (partenariat EDF, 2026).
 
 ---

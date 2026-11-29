@@ -1,9 +1,16 @@
 # Portfolio Selyan
 
+Site personnel de Selyan Mouhali (https://selyanmouhali.fr), Next.js 15.
+
+Documentation : `PRODUCT.md`, `DESIGN.md`, `docs/ARCHITECTURE.md`,
+`docs/STATE.md` (état présent), `AGENTS.md` (règles de travail).
+
 ```bash
 npm ci
 npm run dev
 ```
+
+Vérifications : `npm run typecheck`, `npm run lint`, `npm run test:headers`.
 
 Vérifier la production locale avec `npm run build`. Les polices Bricolage Grotesque,
 Inter et JetBrains Mono sont installées via Fontsource et servies par le site : le
