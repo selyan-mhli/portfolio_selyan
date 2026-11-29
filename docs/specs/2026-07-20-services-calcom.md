@@ -1,6 +1,7 @@
 # Section Services + Cal.com — Design
 
-Date : 2026-07-20 · Statut : validé (placement, popup, pas de tarifs choisis par Selyan).
+Date : 2026-07-20 · Statut : **remplacée** le 2026-10-11 — section Services retirée
+(commit `6383dfc`), les offres vivent sur akselai.fr. Conservée pour mémoire.
 Changement en cours de route : Calendly remplacé par Cal.com (compte créé par Selyan).
 
 ## Objectif
