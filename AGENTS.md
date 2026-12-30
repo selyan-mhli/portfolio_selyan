@@ -29,8 +29,10 @@ contenu biographique : tout fait vient de Selyan.
 - Toute animation respecte `prefers-reduced-motion` : le contenu du hero reste
   visible (voir `app/globals.css`, bloc mouvement réduit).
 - Un CV remplacé impose de régénérer ses aperçus JPEG (commande dans `README.md`).
-- Une fusion dans `main` ne redéploie pas le site : le redéploiement Dokploy est
-  manuel et reste à Selyan.
+- Une fusion dans `main` met en général le site en ligne : Dokploy lance un
+  déploiement dans les minutes qui suivent (détail dans `docs/ARCHITECTURE.md`).
+  Donc pas de fusion sans mandat explicite, et vérifier le site en ligne après
+  chaque fusion. Si rien n'est parti, la relance dans Dokploy reste à Selyan.
 - Pas de CI dans ce dépôt : lancer soi-même build, typecheck et `test:headers`.
 
 ## Contrat de mise à jour

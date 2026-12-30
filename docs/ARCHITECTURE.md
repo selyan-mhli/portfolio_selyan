@@ -42,8 +42,12 @@ Lock : Next 15.5.15, React 19.2.5.
 ## Livraison
 
 - `Dockerfile` en trois étapes (`npm ci`, build, runner `node server.js`, port 3000, utilisateur non root).
-- Hébergé sur le VPS KS1 via Dokploy. Redéploiement **manuel** : une fusion
-  dans `main` ne le déclenche pas.
+- Hébergé sur le VPS KS1 via Dokploy. Une fusion dans `main` est en général suivie
+  d'un déploiement, sans action de Selyan. Relevé du 30/12/2026 dans les journaux
+  de déploiement : 10 des 12 dernières fusions (#3 à #15) ont un journal démarré
+  entre 2 secondes et 7 minutes après la fusion ; #3 et #11 n'en ont pas. Le
+  réglage Dokploy lui-même n'a pas été lu, et la cause des deux absences n'est
+  pas connue : vérifier le site en ligne après chaque fusion.
 - Aucune CI dans le dépôt.
 
 ## Vérification
