@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s · Selyan Mouhali",
   },
   description:
-    "Selyan Mouhali — Founder de Privasee (DLP pour l'IA), étudiant ingénieur à l'UTT. Finaliste & Prix du public du MégaWatt'UTT Challenge (×EDF) et finaliste Natran. Cité dans Le Parisien.",
+    "Selyan Mouhali — Founder de Privasee (DLP pour l'IA), étudiant ingénieur à l'UTT. Prix du public MégaWatt'UTT (×EDF), finaliste Natran. Cité dans Le Parisien.",
   keywords: [
     "Selyan Mouhali",
     "Privasee",
